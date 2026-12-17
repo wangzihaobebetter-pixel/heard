@@ -1,5 +1,10 @@
 # Heard · 听证
 
+> **历史独立版 · Earlier standalone edition**
+> [打开当前 Heard 试听案例](https://practice-desk.zihaowang333.chatgpt.site/heard/?lang=zh#/try) · [Current web app](https://practice-desk.zihaowang333.chatgpt.site/heard/?lang=en#/try)
+> 本仓库记录早期实现。以下安装、密钥和部署说明只适用于这个版本。
+> The setup below applies to this source tree. Work saved in another browser or on another site stays there.
+
 **Notes that can prove themselves.** Press any line — hear the second it was said.
 
 Drop in a recorded interview. It is heard once, in your browser, with your own
